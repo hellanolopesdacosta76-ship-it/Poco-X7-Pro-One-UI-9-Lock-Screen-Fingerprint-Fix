@@ -1,0 +1,6 @@
+id=poco_fp_lockscreen
+name=POCO X7 Pro One UI 9 Lock Screen Fingerprint Fix
+version=v1.0
+versionCode=1
+author=Hellanoxz Tech
+description=Ativa o desbloqueio por impressao digital na tela de bloqueio no port One UI 9.0 (rodin) definindo lockscreen.samsung_biometric e fingerprint_screen_lock de forma idempotente no boot.
