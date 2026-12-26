@@ -1,7 +1,6 @@
 # POCO X7 Pro (rodin) — One UI 9.0 — Lock Screen Fingerprint Fix
 
 ## Overview
-
 KernelSU Next module that fixes fingerprint not appearing on the lock screen after porting One UI 9.0 to Poco X7 Pro (codename `rodin`).
 
 ## Root Cause Diagnosed
